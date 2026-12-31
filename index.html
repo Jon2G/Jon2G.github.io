@@ -1,7 +1,125 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jonathan García — Software Engineer</title>
+<meta name="description" content="Jonathan Eduardo García García, software engineer in Mexico City. .NET, Android and open source.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23e8b44a'>✦</text></svg>">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.lang=(localStorage.getItem('lang')||navigator.language||'en').slice(0,2)==='es'?'es':'en';</script>
+</head>
 <body>
-<!-- <h1>Hello World</h1>
-<p>I'm hosted with GitHub Pages.</p> -->
+<header class="top">
+  <a class="brand" href="#top">Jon2G<span class="star">✦</span></a>
+  <nav>
+    <a href="#work" data-en="Work" data-es="Proyectos">Work</a>
+    <a href="#experience" data-en="Experience" data-es="Experiencia">Experience</a>
+    <a href="#hub" data-en="Open source" data-es="Código abierto">Open source</a>
+    <a href="#writing" data-en="Writing" data-es="Artículos">Writing</a>
+    <a href="#contact" data-en="Contact" data-es="Contacto">Contact</a>
+  </nav>
+  <button id="lang" type="button" aria-label="Switch language">ES</button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="avatar" src="https://avatars.githubusercontent.com/u/24820069?v=4" alt="Jonathan García" width="112" height="112">
+    <p class="kicker" data-en="Mexico City · Software engineer" data-es="Ciudad de México · Ingeniero de software">Mexico City · Software engineer</p>
+    <h1>Jonathan<br>García<span class="star">.</span></h1>
+    <p class="lede" data-en="I build restaurant and point-of-sale software by day, and Android apps, .NET libraries and open-source tools the rest of the time. Master's degree in information security (IPN)."
+       data-es="Construyo software para restaurantes y puntos de venta de día, y apps de Android, librerías .NET y herramientas de código abierto el resto del tiempo. Maestría en seguridad y tecnologías de la información (IPN)."></p>
+    <p class="actions">
+      <a class="btn" href="#work" data-en="See selected work" data-es="Ver proyectos">See selected work</a>
+      <a href="https://github.com/Jon2G">GitHub ↗</a>
+      <a href="https://dev.to/jon2g">DEV ↗</a>
+      <a href="mailto:jonathan.edu.gar@gmail.com">Email ↗</a>
+    </p>
+    <ul class="stats">
+      <li><strong>172</strong><span data-en="public repositories" data-es="repositorios públicos"></span></li>
+      <li><strong>73★</strong><span>TiktokStreakSaver</span></li>
+      <li><strong>.NET · Android</strong><span data-en="main stack" data-es="stack principal"></span></li>
+    </ul>
+  </section>
+
+  <section id="work">
+    <h2><span class="no">01</span><span data-en="Selected work" data-es="Proyectos destacados"></span></h2>
+    <article class="row">
+      <div><h3><a href="https://jon2g.github.io/TiktokStreakSaver/">TiktokStreakSaver</a></h3>
+      <p data-en="Open-source Android app (.NET MAUI) that keeps TikTok streaks alive in the background, with a community of contributors, canary releases and six languages."
+         data-es="App Android de código abierto (.NET MAUI) que mantiene vivas las rachas de TikTok en segundo plano, con comunidad de contribuidores, versiones canary y seis idiomas."></p></div>
+      <p class="meta">C# · MAUI · 73★<br><a href="https://github.com/Jon2G/TiktokStreakSaver">GitHub ↗</a></p>
+    </article>
+    <article class="row">
+      <div><h3 data-en=".NET MAUI libraries" data-es="Librerías .NET MAUI"></h3>
+      <p data-en="Reusable controls and bindings published for other MAUI developers: PDF viewer, flip view, keyboard visibility, state-machine navigation and more."
+         data-es="Controles y bindings reutilizables para otros desarrolladores MAUI: visor PDF, flip view, visibilidad de teclado, navegación por máquina de estados y más."></p>
+      <p class="links"><a href="https://github.com/Jon2G/MauiPdfJSViewer">MauiPdfJSViewer ↗</a> <a href="https://github.com/Jon2G/MAUI-FlipView">MAUI-FlipView ↗</a> <a href="https://github.com/Jon2G/StatelessForMAUI">StatelessForMAUI ↗</a></p></div>
+      <p class="meta">C# · NuGet</p>
+    </article>
+    <article class="row">
+      <div><h3 data-en="Pixel kernel &amp; root modules" data-es="Kernel Pixel y módulos root"></h3>
+      <p data-en="Manual GKI kernel builds for Pixel 11 Pro XL with KernelSU Next and SUSFS, plus LSPosed modules and a desktop admin for root-module libraries."
+         data-es="Compilaciones manuales de kernel GKI para Pixel 11 Pro XL con KernelSU Next y SUSFS, además de módulos LSPosed y un administrador de escritorio para librerías de módulos root."></p>
+      <p class="links"><a href="https://github.com/Jon2G/Pixel-KernelSU-Next-GKI">Pixel kernel ↗</a> <a href="https://github.com/Jon2G/RootModuleVault">RootModuleVault ↗</a> <a href="https://github.com/Jon2G/AA_keyboard_unlock">AA_keyboard_unlock · 20★ ↗</a></p></div>
+      <p class="meta">Android · Kotlin · C++</p>
+    </article>
+    <article class="row">
+      <div><h3><a href="https://github.com/Jon2G/DrunkLion">DrunkLion</a></h3>
+      <p data-en="A personal cocktail recipe app — my own recipe book, built as a web app with a structured ingredient and recipe catalog."
+         data-es="Una app personal de recetas de coctelería: mi propio recetario, construido como web app con catálogo estructurado de ingredientes y recetas."></p></div>
+      <p class="meta">Vue · Web</p>
+    </article>
+  </section>
+
+  <section id="experience">
+    <h2><span class="no">02</span><span data-en="Experience &amp; skills" data-es="Experiencia y habilidades"></span></h2>
+    <article class="row">
+      <div><h3 data-en="Software engineer — corporate systems" data-es="Ingeniero de software — sistemas corporativos"></h3>
+      <p data-en="Restaurant and point-of-sale platform software for a global restaurant chain, based in Mexico City. Previously kernel backend and WebView work in C++."
+         data-es="Software de plataforma para restaurantes y puntos de venta de una cadena global, desde la Ciudad de México. Antes, backend de kernel y WebView en C++."></p></div>
+      <p class="meta" data-en="Mexico City" data-es="Ciudad de México"></p>
+    </article>
+    <article class="row">
+      <div><h3 data-en="Master's in information security" data-es="Maestría en seguridad de la información"></h3>
+      <p data-en="Maestría en Ingeniería en Seguridad y Tecnologías de la Información, Instituto Politécnico Nacional. Final project: an LSPosed Android extension."
+         data-es="Maestría en Ingeniería en Seguridad y Tecnologías de la Información, Instituto Politécnico Nacional. Proyecto final: una extensión Android con LSPosed."></p></div>
+      <p class="meta">IPN · 2025</p>
+    </article>
+    <p class="skills">C# / .NET · .NET MAUI · Android · Kotlin · C++ · TypeScript · Vue · Firebase · GitHub Actions</p>
+  </section>
+
+  <section id="hub">
+    <h2><span class="no">03</span><span data-en="Open-source hub" data-es="Hub de código abierto"></span></h2>
+    <p class="intro" data-en="Everything published under jon2g.github.io, plus the code behind it. A few clicks deeper is where the community work lives."
+       data-es="Todo lo publicado bajo jon2g.github.io y el código detrás. A unos clics más vive el trabajo con la comunidad."></p>
+    <ul class="hub">
+      <li><a href="https://jon2g.github.io/TiktokStreakSaver/">TiktokStreakSaver</a><span data-en="app site" data-es="sitio de la app"></span></li>
+      <li><a href="https://jon2g.github.io/OneTap-Habits/">OneTap-Habits</a><span data-en="habit tracker" data-es="hábitos"></span></li>
+      <li><a href="https://jon2g.github.io/SortMyMix/">SortMyMix</a><span data-en="Spotify playlist sorting" data-es="ordenar playlists de Spotify"></span></li>
+      <li><a href="https://jon2g.github.io/sqlite-net-sync/">sqlite-net-sync</a><span>.NET SQLite ORM</span></li>
+      <li><a href="https://jon2g.github.io/EuclidsPolynomialsEqSolver/">EuclidsPolynomialsEqSolver</a><span data-en="polynomial solver" data-es="solver de polinomios"></span></li>
+      <li><a href="https://github.com/Jon2G?tab=repositories">github.com/Jon2G</a><span data-en="all repositories" data-es="todos los repositorios"></span></li>
+    </ul>
+  </section>
+
+  <section id="writing">
+    <h2><span class="no">04</span><span data-en="Writing" data-es="Artículos"></span></h2>
+    <p class="intro" data-en="Technical articles are published on DEV and linked here as they go live."
+       data-es="Los artículos técnicos se publican en DEV y se enlazan aquí conforme salen."></p>
+    <ul class="hub">
+      <li><a href="https://dev.to/jon2g">dev.to/jon2g</a><span data-en="articles" data-es="artículos"></span></li>
+      <!-- Add each published article here: <li><a href="URL">Title</a><span>DEV</span></li> -->
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2><span class="no">05</span><span data-en="Contact" data-es="Contacto"></span></h2>
+    <p class="big"><a href="mailto:jonathan.edu.gar@gmail.com">jonathan.edu.gar@gmail.com</a></p>
+    <p class="links"><a href="https://github.com/Jon2G">GitHub ↗</a> <a href="https://dev.to/jon2g">DEV ↗</a></p>
+  </section>
+</main>
+<footer>© <span id="year"></span> Jonathan Eduardo García García · Mexico City</footer>
+<script src="app.js"></script>
 </body>
 </html>
